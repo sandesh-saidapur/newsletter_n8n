@@ -1,0 +1,20 @@
+{
+  "name": "pit-wall-digest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weekly motorsport AI newsletter pipeline: n8n, Postgres, an LLM and a small FastAPI service",
+  "engines": {
+    "node": ">=20.19 <=24.x"
+  },
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "start": "bash scripts/start.sh",
+    "digest": "bash scripts/run-now.sh",
+    "stop": "bash scripts/stop.sh",
+    "build:workflows": "python3 scripts/build_workflows.py",
+    "results": "bash -c '. scripts/env.sh && start_db && .venv/bin/python service/metrics.py'"
+  },
+  "dependencies": {
+    "n8n": "2.50.19"
+  }
+}
